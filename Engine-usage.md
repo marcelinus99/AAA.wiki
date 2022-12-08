@@ -1,5 +1,3 @@
-# Engine usage
-
 ## Main Menu
 * File
   * Exit: Close the engine
