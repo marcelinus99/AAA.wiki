@@ -22,6 +22,7 @@
 * Press Alt + Left-click on the mouse to orbit around the focused model
 * Press Arrow keys or Right-click on the mouse and move around to rotate the camera
 * Use the mouse wheel to zoom-in or zoom-out
+* Trick: You can use A+F or D+F to orbit an object horizontally, and W+F or S+F to orbit an object vertically
 ## Console panel
 The console panel displays information logs during all the execution of the engine
 Press Clear button to remove all the logs from the console
