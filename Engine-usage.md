@@ -16,7 +16,7 @@
 * Press Q to move down
 * Press E to move up
 * Press F to focus on the geometry
-* Press Shift to increase speed (3x)
+* Press Shift to increase speed (2x)
 * Press Alt + Left-click on the mouse to orbit around the focused model
 * Press Arrow keys or Right-click on the mouse and move around to rotate the camera
 * Use the mouse wheel to zoom-in or zoom-out
